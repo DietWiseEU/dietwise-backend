@@ -71,6 +71,9 @@ Treat them as any other code using the database with Hibernate Reactive.
 - Root image build uses `Dockerfile` at repository root.
 - Build command:
   - `docker build -t dietwise .`
+- The Ollama chat model IDs are build-time Quarkus properties, passed to the image build as build args. After changing
+  the Dockerfile or the model-ID properties, verify that each build arg reaches its property:
+  - `./dietwise-architecture/src/scripts/test-dockerfile-model-ids.sh`
 - Dockerfile POM copy block is auto-generated for cache-friendly dependency resolution.
 - After adding/removing Maven modules, regenerate the block:
   - `./dietwise-architecture/src/scripts/update-dockerfile-pom-copy.sh`
