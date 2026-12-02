@@ -39,7 +39,7 @@
 		<version.liquibase>5.0.4</version.liquibase>
 		<version.org.immutables>2.12.3</version.org.immutables>
 		<version.postgres>42.7.14</version.postgres><!-- Defined in quarkus-bom, search for org.postgresql; keep here, needed by the build scripts -->
-		<version.quarkus-langchain4j>2.0.0.CR1</version.quarkus-langchain4j>
+		<version.quarkus-langchain4j>2.0.0</version.quarkus-langchain4j>
 		<version.slf4j>2.0.20</version.slf4j><!-- Defined in quarkus-bom, search for slf4j-api - needed because quarkus-bom only uses slf4j-api, we use other artifacts too -->
 		<version.swagger-annotations>1.6.5</version.swagger-annotations>
 		<version.weld-junit5>5.0.3.Final</version.weld-junit5>
